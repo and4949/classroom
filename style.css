@@ -1,0 +1,246 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    margin: 40px;
+}
+.titulo{
+    display: flex;
+    flex-direction: row;
+    width: 1215px;
+    height: 316px;
+    border-radius: 20px;
+    background-color: #464777;    
+}
+.codigo{
+    margin-top: 26px;
+    width: 229px;
+    height: 102px;
+    border-radius: 20px;
+    background-color: #FFFFFF;
+    box-shadow: 4px 4px 4px 0px #00000040;
+}
+.proximas_atividades{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    margin-top: 37px;
+    width: 229px;
+    height: 180px;
+    border-radius: 20px;
+    background-color: #FFFFFF;
+    box-shadow: 4px 4px 4px 0px #00000040;
+
+}
+.atividade{
+    display: flex;
+    align-items: center;
+    width: 957px;
+    height: 91px;
+    border-radius: 20px;
+    background-color: #FFFFFF;
+    box-shadow: 4px 4px 4px 4px #00000040;
+    margin: 26px;
+}
+.area_inferior{
+    display: flex;
+    flex-direction: row;
+}
+
+.nome{
+    margin: 11px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 119px;
+    height: 61px;
+    color: #FFFFFF;
+    font-family: Lato;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 48px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+}
+.separacao_1{
+    display: flex;
+    width: 607px;
+    height: 316px;
+    align-items: flex-end;
+}
+.separacao_2{
+    display: flex;
+    width: 607px;
+    height: 316px;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: space-between;
+}
+.persona{
+    width: 216px;
+    height: 56px;
+    border-radius: 50px;
+    background-color: #FFFFFF;
+    margin-top: 22px;
+    margin-right: 29px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.I{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 31px;
+    border-width: 1px;
+    border-radius: 180px;
+    background-color: #464777;
+    border: 1px solid #FFFFFF;
+    margin: 11px;
+    margin-bottom: 15px;
+
+}
+.i{
+    width: 27px;
+    height: 32px;
+    font-family: Inter;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #FFFFFF;
+}
+.persona3fes{
+    width: 176px;
+    height: 29px;
+    font-family: Inter;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #5DB6FF;
+}
+.persona2{
+    height:32px; 
+    width:26px;
+}
+.info_atividade{
+    display: flex;
+    flex: row;
+    width: 813px;
+    height: 63px;
+    align-items: flex-start;
+}
+.texto_titulo{
+    font-family: Lato;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #665D5D;
+}
+.texto_descricao{
+    width: 94px;
+    height: 19px;
+    display: flex;
+    font-family: Lato;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    color:#878686;
+}
+.texto_geral{
+    display: flex;
+    flex-direction: column;
+}
+
+.livros{
+    position: absolute;
+    top: 22px;
+    left: 600px;
+    opacity: 0.5;
+}
+
+.cod1{
+    width: 153px;
+    height: 39px;
+    font-family: Lato;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #797979;
+}
+.cod2{
+    width: 147px;
+    height: 46px;
+    font-family: Lato;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #5DB6FF;
+}
+
+.px1{
+    font-family: Lato;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #696868;
+}
+.px2{
+    font-family: Lato;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #878686;
+}
+.px3{
+    display: flex;
+    align-self: flex-end;
+    font-family: Lato;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #5DB6FF;
+}
+.comentario{
+    font-family: Lato;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #878686;
+
+
+}
